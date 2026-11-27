@@ -3,3 +3,6 @@
 .probe-profile/
 .brave-*
 .diag*
+
+# Dependencies are installed per machine, never committed.
+node_modules/
